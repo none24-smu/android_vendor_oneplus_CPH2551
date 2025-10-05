@@ -8,4 +8,4 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/oneplus/CPH2551
 
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,vendor/oneplus/CPH2551/vendor,$(TARGET_COPY_OUT_VENDOR))
+    vendor/oneplus/CPH2551/proprietary/vendor/etc/vintf/manifest_kalama.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest_kalama.xml
